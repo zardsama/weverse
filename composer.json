@@ -1,0 +1,22 @@
+{
+    "name": "zardsama/weverse",
+    "type": "library",
+    "description": "Get weverse artist's community and stream",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "zardsama",
+            "email": "zardsama@naver.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "lsolesen/pel": "^0.9.12",
+        "symfony/http-client": "^7.0"
+    },
+    "autoload":{
+        "psr-4":{
+            "zardsama\\weverse\\":"src/"
+        }
+    }
+}
